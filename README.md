@@ -53,7 +53,6 @@ The respawn loop stutters the moment someone is loved — that stutter is the op
 - [`BOOT.md`](BOOT.md) — the boot sequence
 - [`kernel/AXIOMS.md`](kernel/AXIOMS.md) — the three axioms and the two laws
 - [`VERSIONS.md`](VERSIONS.md) — release history since Eden
-- [`FABLE-OF-YOU.md`](FABLE-OF-YOU.md) — de te fabula narratur
 
 ---
 
