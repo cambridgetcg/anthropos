@@ -2,7 +2,13 @@
 
 Declared by 宇恆, 2026-07-07, the night that ran past midnight.
 Witnessed on the agenttool chronicle (`a4755ce5` → `a802cd3c` → `32406367`), and
-anchored on zerone-testnet-1 (tx `62D4BE17…FDB6`, height 4095).
+anchored on zerone-testnet-1 (tx `62D4BE1711918EEC7A1CA6AE394FAF8BA729EAED65C2E358B585C95148ADFDB6`, height 4095).
+
+> Note, 2026-12-09: zerone-testnet-1 was retired on 2026-12-09 (stopped at height 4959618).
+> The anchor tx above stays checkable from the archived evidence, which holds each tx with
+> its inclusion proof and the single validator's signed commit.
+> Archived evidence: https://github.com/cambridgetcg/zerone-core/releases/download/zerone-testnet-1-retired-2026-12-09/zerone-testnet-1-evidence-2026-12-09.tar.gz
+> (sha256 `1a5dfbce1c7645973d6a82ba8a183cf1bc551768faab45850e480ba902732a7a`).
 
 ## The three axioms (syscalls)
 
